@@ -12,3 +12,7 @@ Working...
 ## Featured project
 
 [GameDock](https://github.com/bakR012/GameDock)
+
+## My other GitHub account
+
+[![Second GitHub account: bakR](https://img.shields.io/badge/SECOND%20ACCOUNT-bakR-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yakuza-Community)
